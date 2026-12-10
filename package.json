@@ -7,11 +7,13 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "deploy": "gh-pages -d dist_encrypted"
+    "encrypt": "staticrypt dist/ -r -d dist_encrypted",
+    "deploy": "vite build && staticrypt dist/ -r -d dist_encrypted && gh-pages -d dist_encrypted/dist"
   },
   "devDependencies": {
     "gh-pages": "^6.3.0",
     "staticrypt": "^3.5.4",
-    "vite": "^8.4.0"
+    "vite": "^8.4.0",
+    "vite-plugin-html-inject": "^1.2.0"
   }
 }
