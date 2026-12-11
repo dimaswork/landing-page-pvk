@@ -9,11 +9,24 @@
   --header-h: 92px;
 }
 
+/* helpers */
+body .d-none {
+  display: none;
+}
+
+a[href^="tel:"] {
+  text-decoration: none;
+  color: var(--accent);
+  text-wrap: nowrap;
+}
+
+/* common */
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
+
 html {
   scroll-behavior: smooth;
   background: var(--bg);
@@ -25,6 +38,7 @@ html {
     sans-serif;
   -webkit-font-smoothing: antialiased;
 }
+
 body {
   background: var(--bg);
   color: var(--text);
@@ -183,7 +197,8 @@ body {
 .screen-hero .bg-layer,
 .screen-rtv .bg-layer,
 .screen-zrv .bg-layer,
-.screen-avia .bg-layer {
+.screen-sbpp .bg-layer,
+.screen-recruiting .bg-layer {
   animation: kenBurnsCinema 20s ease-in-out infinite alternate;
 }
 .screen-rtv .bg-layer {
@@ -192,9 +207,14 @@ body {
 .screen-zrv .bg-layer {
   animation-delay: -10s;
 }
-.screen-avia .bg-layer {
+.screen-sbpp .bg-layer {
   animation-delay: -14s;
 }
+
+.screen-recruiting .bg-layer {
+  animation-delay: -20s;
+}
+
 @keyframes kenBurnsCinema {
   0% {
     transform: translate3d(-0.8%, calc(var(--py, 0px) - 0.6%), 0) scale(1.01);
@@ -221,7 +241,7 @@ body {
 
 /* DESKTOP BACKGROUNDS + ARTISTIC VIGNETTES */
 .screen-hero .bg-layer {
-  background-image: url("/assets/hero_dark.jpg");
+  background-image: url("/assets/hero_dark.jpeg");
   background-position: center center;
 }
 .screen-hero .scrim {
@@ -289,11 +309,11 @@ body {
     );
 }
 
-.screen-avia .bg-layer {
-  background-image: url("/assets/scene_avia_dark_v9.jpg");
+.screen-sbpp .bg-layer {
+  background-image: url("/assets/scene_drone_dark.webp");
   background-position: center center;
 }
-.screen-avia .scrim {
+.screen-sbpp .scrim {
   background:
     linear-gradient(
       90deg,
@@ -312,13 +332,44 @@ body {
     );
 }
 
+/*  */
+.screen-recruiting .bg-layer {
+  background-image: url("/assets/shevrones_d.jpeg");
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: none !important;
+  background-size: auto 100%;
+  background-position: calc(50% + 50px) center;
+  background-color: #121212;
+}
+
+.screen-recruiting .scrim {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(18, 18, 18, 0.62) 0%,
+      rgba(18, 18, 18, 0.1) 15%,
+      rgba(18, 18, 18, 0.25) 32%,
+      rgba(18, 18, 18, 0.85) 50%,
+      rgba(18, 18, 18, 0.98) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(18, 18, 18, 0.55) 0%,
+      rgba(18, 18, 18, 0) 18%,
+      rgba(18, 18, 18, 0) 80%,
+      rgba(18, 18, 18, 0.86) 100%
+    );
+}
+
 /* SCREEN 5 (INVITE): FULL 4x2 COLLAGE CENTERED BEHIND TRANSLUCENT COPY & FORM */
 .screen-invite .bg-layer {
   inset: 0;
   width: 100%;
   height: 100%;
   transform: none !important;
-  background-image: url("/assets/invite_people_dark_v7.jpg");
+  background-image: url("/assets/invite_people_dark.jpeg");
   background-size: 100% auto;
   background-position: center calc(50% + 36px);
   background-color: #121212;
@@ -530,6 +581,16 @@ body {
   left: 0;
   color: var(--accent);
   font-weight: 800;
+}
+
+.points.phones {
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.phones li {
+  flex: 1 1 calc(50% - 12px);
+  box-sizing: border-box;
 }
 
 .cta-btn {
@@ -841,6 +902,11 @@ body {
        SMARTPHONE (V10): BREATHABLE STORIES-STYLE SWIPE (REAL PHONE BUDGET)
        ===================================================================== */
 @media (max-width: 768px) {
+  /* helpers */
+  .d-none-mobile {
+    display: none;
+  }
+  /*  */
   :root {
     --header-h: 62px;
   }
@@ -874,15 +940,15 @@ body {
   }
   .telemetry-bar {
     padding: 0 10px 6px;
-    grid-template-columns: 0.9fr 1.03fr 1.07fr;
+    grid-template-columns: 0.9fr 0.9fr 1fr 1.15fr;
     gap: 5px;
   }
   .tele-seg {
-    font-size: 8.4px;
-    padding: 5px 4px;
-    line-height: 1.1;
+    font-size: 8px;
+    padding: 5px 3px;
+    line-height: 1.2;
     gap: 3px;
-    letter-spacing: 0.015em;
+    letter-spacing: 0.01em;
     white-space: nowrap;
   }
   .tele-dot {
@@ -935,7 +1001,7 @@ body {
     background-color: #121212;
   }
   .screen-hero .bg-layer {
-    background-image: url("/assets/hero_dark_mobile.jpg");
+    background-image: url("/assets/hero_dark_mobile.jpeg");
     background-position: center 26px;
     filter: brightness(1.18) contrast(1.04);
   }
@@ -945,11 +1011,11 @@ body {
   .screen-zrv .bg-layer {
     background-image: url("/assets/scene_zrv_mobile.jpg");
   }
-  .screen-avia .bg-layer {
-    background-image: url("/assets/scene_avia_mobile.jpg");
+  .screen-sbpp .bg-layer {
+    background-image: url("/assets/scene_drone_dark_mobile.jpeg");
   }
   .screen-invite .bg-layer {
-    background-image: url("/assets/invite_people_mobile_v7.jpg");
+    background-image: url("/assets/invite_people_mobile.jpeg");
     background-size: 100% auto;
     background-position: center -28px;
   }
@@ -968,7 +1034,7 @@ body {
     );
   }
   .screen-rtv .scrim,
-  .screen-avia .scrim {
+  .screen-sbpp .scrim {
     background: linear-gradient(
       180deg,
       rgba(18, 18, 18, 0.22) 0%,
@@ -1170,6 +1236,32 @@ body {
     width: 100%;
     padding: 12px 16px;
     font-size: 14px;
+  }
+
+  /*  */
+  .screen-recruiting .bg-layer {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-size: 220% auto;
+    background-position: calc(50% + 150px) calc(50% - 200px);
+  }
+
+  .screen-recruiting .scrim {
+    background:
+      linear-gradient(
+        90deg,
+        rgba(18, 18, 18, 0.25) 0%,
+        rgba(18, 18, 18, 0.85) 50%,
+        rgba(18, 18, 18, 0.98) 100%
+      ),
+      linear-gradient(
+        180deg,
+        rgba(18, 18, 18, 0.55) 0%,
+        rgba(18, 18, 18, 0.5) 18%,
+        rgba(18, 18, 18, 0) 80%,
+        rgba(18, 18, 18, 0.86) 100%
+      );
   }
 
   /* MOBILE SCREEN 5 (INVITE): ALL 4 COLLAGE PHOTOS CLEAR + NAME & PHONE FULLY VISIBLE ABOVE FOLD */

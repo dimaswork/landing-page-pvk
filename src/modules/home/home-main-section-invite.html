@@ -1,0 +1,150 @@
+<section class="screen screen-invite" id="screen-invite" data-index="5">
+  <div class="bg-layer"></div>
+  <div class="scrim"></div>
+  <div class="container">
+    <div class="invite-grid">
+      <div class="invite-copy">
+        <h2 class="invite-title">
+          Ти вже дещо про нас дізнався -
+          <span class="accent-line">розкажи про себе, виходь на зв'язок</span>
+        </h2>
+        <p class="lead-text">
+          Можна запитати представника ПвК «Схід» про все, що незручно питати
+          вголос.
+        </p>
+        <div class="trust-list">
+          <div class="trust-item">
+            <strong>Кнопка запрошення - не пропозиція ТЦК</strong> - жодного
+            примусу.
+          </div>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <form id="recruitForm" novalidate>
+          <div class="field">
+            <label for="fName">Ім'я або позивний *</label>
+            <input
+              type="text"
+              id="fName"
+              name="name"
+              placeholder="Як до тебе звертатися"
+              autocomplete="name"
+              required
+            />
+            <div class="field-err" id="errName">
+              Вкажи ім'я або позивний (від 2 символів)
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="fPhone">Телефон (WhatsApp) *</label>
+            <input
+              type="tel"
+              id="fPhone"
+              name="phone"
+              placeholder="+380 00 000 00 00"
+              autocomplete="tel"
+              required
+            />
+            <div class="field-err" id="errPhone">
+              Вкажи коректний номер телефону (9-15 цифр)
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="fCity"
+              >Місто або область
+              <span>(підберемо варіант поруч із домом)</span></label
+            >
+            <input
+              type="text"
+              id="fCity"
+              name="city"
+              placeholder="Наприклад: Дніпро, Харків, Запоріжжя"
+              autocomplete="address-level2"
+            />
+          </div>
+
+          <div class="field">
+            <label>Цікавий напрям <span>(необов'язково)</span></label>
+            <div class="branch-pills" id="branchPills">
+              <button type="button" class="branch-pill" data-branch="РТВ">
+                РТВ
+              </button>
+              <button type="button" class="branch-pill" data-branch="ЗРВ">
+                ЗРВ
+              </button>
+              <button type="button" class="branch-pill" data-branch="СБПП">
+                СБПП
+              </button>
+            </div>
+            <input type="hidden" id="fBranch" name="branch" value="" />
+          </div>
+
+          <div class="field">
+            <label for="fHealth"
+              >Обмеження за станом здоров'я
+              <span>(підберемо посаду, графік, умови)</span></label
+            >
+            <select id="fHealth" name="health_status">
+              <option value="">Не вказувати (необов'язково)</option>
+              <option value="Без обмежень">Без обмежень</option>
+              <option value="Є обмеження - підберемо посаду й умови">
+                Є обмеження - підберемо посаду й умови
+              </option>
+              <option value="Є висновок ВЛК (підрозділи забезпечення)">
+                Є висновок ВЛК (підрозділи забезпечення)
+              </option>
+              <option value="Обговоримо особисто в чаті">
+                Обговоримо особисто в чаті
+              </option>
+            </select>
+          </div>
+
+          <label class="check-row">
+            <input type="checkbox" id="fVisit" name="visit_preview" />
+            <span>Хочу спершу подивитися на роботу і поспілкуватися</span>
+          </label>
+
+          <div class="hp-field" aria-hidden="true">
+            <label for="fWebsite">Website</label>
+            <input
+              type="text"
+              id="fWebsite"
+              name="website"
+              tabindex="-1"
+              autocomplete="off"
+            />
+          </div>
+
+          <button type="submit" class="cta-btn form-submit" id="submitBtn">
+            Перейти у WhatsApp
+          </button>
+          <p class="form-foot">
+            Розмова тільки між нами - дані нікому не передаються.
+          </p>
+        </form>
+
+        <div class="confirm-box" id="confirmBox">
+          <div class="confirm-badge">ЗАЯВКУ ПРИЙНЯТО</div>
+          <div class="confirm-title">Готово - відкриваємо чат у WhatsApp</div>
+          <p class="confirm-text">
+            Якщо WhatsApp не відкрився автоматично, натисни кнопку нижче.
+          </p>
+          <a
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="cta-btn form-submit"
+            id="waFallbackBtn"
+            >Відкрити чат у WhatsApp</a
+          >
+          <button type="button" class="reset-link" id="resetFormBtn">
+            Заповнити ще раз
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
