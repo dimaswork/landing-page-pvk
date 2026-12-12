@@ -1,0 +1,186 @@
+<section class="screen screen-invite" id="screen-invite" data-index="5">
+  <div class="bg-layer"></div>
+  <div class="scrim"></div>
+  <div class="container">
+    <div class="invite-grid">
+      <div class="invite-copy">
+        <h2 class="invite-title">
+          Ти вже дещо про нас дізнався -
+          <span class="accent-line">розкажи про себе, виходь на зв'язок</span>
+        </h2>
+        <p class="lead-text">
+          Можна запитати представника ПвК «Схід» про все, що незручно питати
+          вголос.
+        </p>
+        <div class="trust-list">
+          <div class="trust-item">
+            <strong>Кнопка запрошення - не пропозиція ТЦК</strong> - жодного
+            примусу.
+          </div>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <form id="recruitForm" novalidate>
+          <div class="field">
+            <label for="fName">Ім'я або позивний *</label>
+            <input
+              type="text"
+              id="fName"
+              name="name"
+              placeholder="Як до тебе звертатися"
+              autocomplete="name"
+              required
+            />
+            <div class="field-err" id="errName">
+              Вкажи ім'я або позивний (від 2 символів)
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="fPhone">Телефон (WhatsApp) *</label>
+            <input
+              type="tel"
+              id="fPhone"
+              name="phone"
+              placeholder="+380 00 000 00 00"
+              autocomplete="tel"
+              required
+            />
+            <div class="field-err" id="errPhone">
+              Вкажи коректний номер телефону (9-15 цифр)
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="fCity"
+              >Місто або область
+              <span>(підберемо варіант поруч із домом)</span></label
+            >
+            <input
+              type="text"
+              id="fCity"
+              name="city"
+              placeholder="Наприклад: Дніпро, Харків, Запоріжжя"
+              autocomplete="address-level2"
+            />
+          </div>
+
+          <div class="field">
+            <label>Цікавий напрям <span>(необов'язково)</span></label>
+            <div class="branch-pills" id="branchPills">
+              <button type="button" class="branch-pill" data-branch="А3297">
+                А3297 - <a href="tel:0998713610">099-871-36-10</a>
+              </button>
+              <button type="button" class="branch-pill" data-branch="А4608">
+                А4608 - <a href="tel:0632511125">063-251-11-25</a>
+              </button>
+              <button type="button" class="branch-pill" data-branch="А0593">
+                А0593 - <a href="tel:0989394578">098-939-45-78</a>
+              </button>
+              <button type="button" class="branch-pill" data-branch="А1215">
+                А1215 - <a href="tel:0984017117">098-401-71-17</a>
+              </button>
+              <button type="button" class="branch-pill" data-branch="А4717">
+                А4717 - <a href="tel:0660749782">066-074-97-82</a>
+              </button>
+              <button type="button" class="branch-pill" data-branch="А1451">
+                А1451 - <a href="tel:0633905512">063-390-55-12</a>
+              </button>
+              <button type="button" class="branch-pill" data-branch="А4882">
+                А4882 - <a href="tel:0931484651">093-148-46-51</a>
+              </button>
+              <button type="button" class="branch-pill" data-branch="А0423">
+                А0423 - <a href="tel:0660944565">066-094-45-65</a>
+              </button>
+              <button type="button" class="branch-pill" data-branch="А3546">
+                А3546 - <a href="tel:0679702345">067-970-23-45</a>
+              </button>
+              <button type="button" class="branch-pill" data-branch="А0742">
+                А0742 - <a href="tel:0966013682">096-601-36-82</a>
+              </button>
+              <button type="button" class="branch-pill" data-branch="А4944">
+                А4944 - <a href="tel:0673494953">067-349-49-53</a>
+              </button>
+              <button type="button" class="branch-pill" data-branch="А4950">
+                А4950 - <a href="tel:0999448441">099-944-84-41</a>
+              </button>
+              <button type="button" class="branch-pill" data-branch="А4953">
+                А4953 - <a href="tel:0939074992">093-907-49-92</a>
+              </button>
+              <button type="button" class="branch-pill" data-branch="А4966">
+                А4966 - <a href="tel:0973939227">097-393-92-27</a>
+              </button>
+              <button type="button" class="branch-pill" data-branch="А4992">
+                А4992 - <a href="tel:0637915563">063-791-55-63</a>
+              </button>
+            </div>
+            <input type="hidden" id="fBranch" name="branch" value="" />
+          </div>
+
+          <div class="field">
+            <label for="fHealth"
+              >Обмеження за станом здоров'я
+              <span>(підберемо посаду, графік, умови)</span></label
+            >
+            <select id="fHealth" name="health_status">
+              <option value="">Не вказувати (необов'язково)</option>
+              <option value="Без обмежень">Без обмежень</option>
+              <option value="Є обмеження - підберемо посаду й умови">
+                Є обмеження - підберемо посаду й умови
+              </option>
+              <option value="Є висновок ВЛК (підрозділи забезпечення)">
+                Є висновок ВЛК (підрозділи забезпечення)
+              </option>
+              <option value="Обговоримо особисто в чаті">
+                Обговоримо особисто в чаті
+              </option>
+            </select>
+          </div>
+
+          <label class="check-row">
+            <input type="checkbox" id="fVisit" name="visit_preview" />
+            <span>Хочу спершу подивитися на роботу і поспілкуватися</span>
+          </label>
+
+          <div class="hp-field" aria-hidden="true">
+            <label for="fWebsite">Website</label>
+            <input
+              type="text"
+              id="fWebsite"
+              name="website"
+              tabindex="-1"
+              autocomplete="off"
+            />
+          </div>
+
+          <button type="submit" class="cta-btn form-submit" id="submitBtn">
+            Перейти у WhatsApp
+          </button>
+          <p class="form-foot">
+            Розмова тільки між нами - дані нікому не передаються.
+          </p>
+        </form>
+
+        <div class="confirm-box" id="confirmBox">
+          <div class="confirm-badge">ЗАЯВКУ ПРИЙНЯТО</div>
+          <div class="confirm-title">Готово - відкриваємо чат у WhatsApp</div>
+          <p class="confirm-text">
+            Якщо WhatsApp не відкрився автоматично, натисни кнопку нижче.
+          </p>
+          <a
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="cta-btn form-submit"
+            id="waFallbackBtn"
+            >Відкрити чат у WhatsApp</a
+          >
+          <button type="button" class="reset-link" id="resetFormBtn">
+            Заповнити ще раз
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

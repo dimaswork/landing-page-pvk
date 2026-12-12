@@ -1,4 +1,5 @@
 import "./style.css";
+import "./zrv.css";
 
 const APP_CONFIG = {
   webhookUrl: "",

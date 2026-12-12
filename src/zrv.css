@@ -1,0 +1,117 @@
+.screen-1 .bg-layer {
+  background-image: url("/assets/zrv/0M9A4677.jpg");
+  background-position: center center;
+}
+
+.screen-2 .bg-layer {
+  background-image: url("/assets/zrv/0M9A6152.jpg");
+  background-position: left center;
+}
+
+.screen-3 .bg-layer {
+  background-image: url("/assets/zrv/0M9A6273.jpg");
+  background-position: center center;
+}
+
+.screen-4 .bg-layer {
+  background-image: url("/assets/zrv/0M9A6550.jpg");
+  background-position: center center;
+}
+
+.screen-5 .bg-layer {
+  background-image: url("/assets/zrv/0M9A8010.jpg");
+  background-position: center center;
+}
+
+.screen-6 .bg-layer {
+  background-image: url("/assets/zrv/IMG_8355.jpg");
+  background-position: center center;
+}
+
+.screen-7 .bg-layer {
+  background-image: url("/assets/zrv/IMG_8589.jpg");
+  background-position: center center;
+}
+
+.screen-8 .bg-layer {
+  background-image: url("/assets/zrv/IMG_7784.jpg");
+  background-position: center center;
+}
+
+.screen-1 .scrim,
+.screen-3 .scrim,
+.screen-5 .scrim,
+.screen-7 .scrim {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(18, 18, 18, 0.94) 0%,
+      rgba(18, 18, 18, 0.78) 27%,
+      rgba(18, 18, 18, 0.22) 45%,
+      rgba(18, 18, 18, 0.03) 80%,
+      rgba(18, 18, 18, 0.48) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(18, 18, 18, 0.48) 0%,
+      rgba(18, 18, 18, 0) 18%,
+      rgba(18, 18, 18, 0) 80%,
+      rgba(18, 18, 18, 0.86) 100%
+    );
+}
+
+.screen-2 .scrim,
+.screen-4 .scrim,
+.screen-6 .scrim,
+.screen-8 .scrim {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(18, 18, 18, 0.62) 0%,
+      rgba(18, 18, 18, 0.06) 20%,
+      rgba(18, 18, 18, 0.16) 52%,
+      rgba(18, 18, 18, 0.78) 72%,
+      rgba(18, 18, 18, 0.95) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(18, 18, 18, 0.55) 0%,
+      rgba(18, 18, 18, 0) 18%,
+      rgba(18, 18, 18, 0) 80%,
+      rgba(18, 18, 18, 0.86) 100%
+    );
+}
+
+@media (max-width: 768px) {
+  .screen-1 .bg-layer,
+  .screen-2 .bg-layer,
+  .screen-3 .bg-layer,
+  .screen-4 .bg-layer,
+  .screen-5 .bg-layer,
+  .screen-6 .bg-layer,
+  .screen-7 .bg-layer,
+  .screen-8 .bg-layer {
+    /* background-position: -100px calc(50% - 200px); */
+    background-position: center 50px;
+    background-size: auto 50%;
+  }
+
+  .screen-1 .scrim,
+  .screen-3 .scrim,
+  .screen-5 .scrim,
+  .screen-7 .scrim,
+  .screen-2 .scrim,
+  .screen-4 .scrim,
+  .screen-6 .scrim,
+  .screen-8 .scrim {
+    background: linear-gradient(
+      180deg,
+      rgba(18, 18, 18, 0.22) 0%,
+      rgba(18, 18, 18, 0.5) 12%,
+      rgba(18, 18, 18, 0.2) 30%,
+      rgba(18, 18, 18, 0.9) 50%,
+      rgba(18, 18, 18, 0.97) 80%,
+      rgba(18, 18, 18, 1) 100%
+    );
+  }
+}
