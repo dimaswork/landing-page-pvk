@@ -11,11 +11,13 @@ const APP_CONFIG = {
 };
 
 (function () {
-  let slidesCount = 6;
+  let slidesCount = 5;
 
   const sectionInviteEl = document.querySelector("#screen-invite");
   if (sectionInviteEl) {
-    slidesCount = sectionInviteEl.getAttribute("data-index");
+    slidesCount =
+      sectionInviteEl.getAttribute("data-index") &&
+      parseInt(sectionInviteEl.getAttribute("data-index"));
   }
 
   var track = document.getElementById("screensTrack");
@@ -50,8 +52,6 @@ const APP_CONFIG = {
         btn.classList.toggle("active", nav === "sbpp");
       } else if (index === 4) {
         btn.classList.toggle("active", nav === "reb");
-      } else if (index === 5) {
-        btn.classList.toggle("active", nav === "recruiting");
       } else if (index === slidesCount) {
         btn.classList.toggle("active", nav === "invite");
       }
