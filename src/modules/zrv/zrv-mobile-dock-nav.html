@@ -1,0 +1,67 @@
+<div class="mobile-dock">
+  <div class="dock-nav">
+    <div class="dock-bars">
+      <button
+        type="button"
+        class="dock-bar {=$data-class-btn-0}"
+        data-slide="0"
+        aria-label="Екран 1"
+      ></button>
+      <button
+        type="button"
+        class="dock-bar {=$data-class-btn-1}"
+        data-slide="1"
+        aria-label="Екран 2"
+      ></button>
+      <button
+        type="button"
+        class="dock-bar {=$data-class-btn-2}"
+        data-slide="2"
+        aria-label="Екран 3"
+      ></button>
+      <button
+        type="button"
+        class="dock-bar {=$data-class-btn-3}"
+        data-slide="3"
+        aria-label="Екран 4"
+      ></button>
+      <button
+        type="button"
+        class="dock-bar {=$data-class-btn-4}"
+        data-slide="4"
+        aria-label="Екран 5"
+      ></button>
+      <button
+        type="button"
+        class="dock-bar {=$data-class-btn-5}"
+        data-slide="5"
+        aria-label="Екран 6"
+      ></button>
+    </div>
+    <div class="dock-counter">
+      <button
+        type="button"
+        class="dock-arrow {=$prev-display}"
+        data-slide="{=$data-slide-prev}"
+        aria-label="Назад"
+      >
+        &larr;
+      </button>
+      <button
+        type="button"
+        class="dock-arrow {=$next-display}"
+        data-slide="{=$data-slide-next}"
+        aria-label="Далі"
+      >
+        &rarr;
+      </button>
+    </div>
+  </div>
+  <button
+    type="button"
+    class="cta-btn {=$btn-class}"
+    data-go-invite="{=$data-go-invite}"
+  >
+    {=$invite-btn-text}
+  </button>
+</div>

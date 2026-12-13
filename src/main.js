@@ -11,7 +11,12 @@ const APP_CONFIG = {
 };
 
 (function () {
-  const slidesCount = 6;
+  let slidesCount = 6;
+
+  const sectionInviteEl = document.querySelector("#screen-invite");
+  if (sectionInviteEl) {
+    slidesCount = sectionInviteEl.getAttribute("data-index");
+  }
 
   var track = document.getElementById("screensTrack");
   var screens = Array.prototype.slice.call(
@@ -256,18 +261,35 @@ const APP_CONFIG = {
   const carouselsDelay = 7000; //ms (0 to disable)
   const carouselAnimation = "slide"; // 'slide' | 'fade'
   // Init
-  const carouselZrv = new FullWidthCarousel(".zrv-carouser", {
-    effect: carouselAnimation,
-    autoplay: carouselsDelay, //
-  });
+  const carouselZrvEl = document.querySelector(".zrv-carouser");
+  if (carouselZrvEl) {
+    new FullWidthCarousel(carouselZrvEl, {
+      effect: carouselAnimation,
+      autoplay: carouselsDelay,
+    });
+  }
 
-  const carouselRtv = new FullWidthCarousel(".rtv-carouser", {
-    effect: carouselAnimation,
-    autoplay: carouselsDelay, // ms (0 to disable)
-  });
+  const carouselRtvEl = document.querySelector(".rtv-carouser");
+  if (carouselZrvEl) {
+    new FullWidthCarousel(carouselRtvEl, {
+      effect: carouselAnimation,
+      autoplay: carouselsDelay,
+    });
+  }
 
-  const carouselSbpp = new FullWidthCarousel(".sbpp-carouser", {
-    effect: carouselAnimation,
-    autoplay: carouselsDelay,
-  });
+  const carouselSbppEl = document.querySelector(".sbpp-carouser");
+  if (carouselSbppEl) {
+    new FullWidthCarousel(carouselSbppEl, {
+      effect: carouselAnimation,
+      autoplay: carouselsDelay,
+    });
+  }
+
+  const carouselZrvHeroEl = document.querySelector(".zrv-hero");
+  if (carouselZrvHeroEl) {
+    new FullWidthCarousel(carouselZrvHeroEl, {
+      effect: carouselAnimation,
+      autoplay: carouselsDelay,
+    });
+  }
 })();
