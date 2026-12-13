@@ -182,7 +182,9 @@ body {
   padding-top: var(--header-h);
   padding-bottom: 56px;
 }
-.bg-layer {
+
+.fw-carousel,
+.bg-layer:not(.fw-slide) {
   position: absolute;
   inset: -3.5%;
   width: 107%;
@@ -194,6 +196,8 @@ body {
   transform: translate3d(0, var(--py, 0px), 0) scale(1.04);
   will-change: transform;
 }
+
+.fw-carousel,
 .screen-hero .bg-layer,
 .screen-rtv .bg-layer,
 .screen-zrv .bg-layer,
@@ -202,6 +206,11 @@ body {
 .screen-recruiting .bg-layer {
   animation: kenBurnsCinema 20s ease-in-out infinite alternate;
 }
+
+.fw-carousel {
+  animation-delay: -5s;
+}
+
 .screen-rtv .bg-layer {
   animation-delay: -5s;
 }
@@ -291,7 +300,7 @@ body {
 }
 
 .screen-zrv .bg-layer {
-  background-image: url("/assets/scene_zrv_dark.jpg");
+  background-image: url("/assets/zrv-home-page/scene_zrv_dark.jpg");
   background-position: left center;
 }
 

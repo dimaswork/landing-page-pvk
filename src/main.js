@@ -1,5 +1,7 @@
 import "./style.css";
 import "./zrv.css";
+import "./carousel.css";
+import { FullWidthCarousel } from "./carousel.js";
 
 const APP_CONFIG = {
   webhookUrl: "",
@@ -247,5 +249,25 @@ const APP_CONFIG = {
     selectBranch("");
     confirmBox.classList.remove("show");
     form.style.display = "block";
+  });
+
+  // carousel
+
+  const carouselsDelay = 7000; //ms (0 to disable)
+  const carouselAnimation = "slide"; // 'slide' | 'fade'
+  // Init
+  const carouselZrv = new FullWidthCarousel(".zrv-carouser", {
+    effect: carouselAnimation,
+    autoplay: carouselsDelay, //
+  });
+
+  const carouselRtv = new FullWidthCarousel(".rtv-carouser", {
+    effect: carouselAnimation,
+    autoplay: carouselsDelay, // ms (0 to disable)
+  });
+
+  const carouselSbpp = new FullWidthCarousel(".sbpp-carouser", {
+    effect: carouselAnimation,
+    autoplay: carouselsDelay,
   });
 })();
