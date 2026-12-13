@@ -127,7 +127,7 @@ body {
   margin: 0 auto;
   padding: 0 24px 10px;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 8px;
   text-wrap: nowrap;
 }
@@ -198,6 +198,7 @@ body {
 .screen-rtv .bg-layer,
 .screen-zrv .bg-layer,
 .screen-sbpp .bg-layer,
+.screen-reb .bg-layer,
 .screen-recruiting .bg-layer {
   animation: kenBurnsCinema 20s ease-in-out infinite alternate;
 }
@@ -210,9 +211,12 @@ body {
 .screen-sbpp .bg-layer {
   animation-delay: -14s;
 }
+.screen-reb .bg-layer {
+  animation-delay: -20s;
+}
 
 .screen-recruiting .bg-layer {
-  animation-delay: -20s;
+  animation-delay: -25s;
 }
 
 @keyframes kenBurnsCinema {
@@ -290,6 +294,14 @@ body {
   background-image: url("/assets/scene_zrv_dark.jpg");
   background-position: left center;
 }
+
+.screen-reb .bg-layer {
+  background-image: url("/assets/reb-home-page/reb-d.jpeg");
+  background-position: center;
+  background-size: auto 100%;
+}
+
+.screen-reb .scrim,
 .screen-zrv .scrim {
   background:
     linear-gradient(
@@ -784,7 +796,7 @@ body {
 }
 .branch-pills {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 8px;
 }
 .branch-pill {
@@ -908,7 +920,7 @@ body {
   }
   /*  */
   :root {
-    --header-h: 62px;
+    --header-h: 90px;
   }
   html,
   body {
@@ -940,16 +952,19 @@ body {
   }
   .telemetry-bar {
     padding: 0 10px 6px;
-    grid-template-columns: 0.9fr 0.9fr 1fr 1.15fr;
+    display: flex;
+    flex-wrap: wrap;
     gap: 5px;
   }
   .tele-seg {
     font-size: 8px;
-    padding: 5px 3px;
+    padding: 5px 10px;
     line-height: 1.2;
     gap: 3px;
     letter-spacing: 0.01em;
     white-space: nowrap;
+    flex: 1;
+    min-width: 1;
   }
   .tele-dot {
     display: none;
@@ -1014,6 +1029,11 @@ body {
   .screen-sbpp .bg-layer {
     background-image: url("/assets/scene_drone_dark_mobile.jpeg");
   }
+  .screen-reb .bg-layer {
+    background-image: url("/assets/reb-home-page/reb-m.png");
+    background-position: -300px 80px;
+    background-size: auto 60%;
+  }
   .screen-invite .bg-layer {
     background-image: url("/assets/invite_people_mobile.jpeg");
     background-size: 100% auto;
@@ -1045,7 +1065,8 @@ body {
       rgba(18, 18, 18, 1) 100%
     );
   }
-  .screen-zrv .scrim {
+  .screen-zrv .scrim,
+  .screen-reb .scrim {
     background: linear-gradient(
       180deg,
       rgba(18, 18, 18, 0.18) 0%,
@@ -1072,6 +1093,8 @@ body {
     right: 12px;
     left: auto;
   }
+
+  .screen-reb .hud-badges,
   .screen-zrv .hud-badges {
     right: 12px;
     left: auto;

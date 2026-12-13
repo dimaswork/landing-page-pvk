@@ -9,6 +9,8 @@ const APP_CONFIG = {
 };
 
 (function () {
+  const slidesCount = 6;
+
   var track = document.getElementById("screensTrack");
   var screens = Array.prototype.slice.call(
     document.querySelectorAll(".screen"),
@@ -31,7 +33,7 @@ const APP_CONFIG = {
     });
     navBtns.forEach(function (btn) {
       var nav = btn.getAttribute("data-nav");
-      if (index === 0 || index === 5) {
+      if (index === 0 || index === slidesCount) {
         btn.classList.add("active");
       } else if (index === 1) {
         btn.classList.toggle("active", nav === "rtv");
@@ -40,8 +42,10 @@ const APP_CONFIG = {
       } else if (index === 3) {
         btn.classList.toggle("active", nav === "sbpp");
       } else if (index === 4) {
-        btn.classList.toggle("active", nav === "recruiting");
+        btn.classList.toggle("active", nav === "reb");
       } else if (index === 5) {
+        btn.classList.toggle("active", nav === "recruiting");
+      } else if (index === slidesCount) {
         btn.classList.toggle("active", nav === "invite");
       }
     });
@@ -78,7 +82,7 @@ const APP_CONFIG = {
     el.addEventListener("click", function () {
       var br = el.getAttribute("data-go-invite");
       if (br) selectBranch(br);
-      goToSlide(4);
+      goToSlide(slidesCount);
     });
   });
 
@@ -111,7 +115,7 @@ const APP_CONFIG = {
     function () {
       if (!isMobile()) return;
       var idx = Math.round(track.scrollLeft / Math.max(track.clientWidth, 1));
-      setActiveNav(Math.max(0, Math.min(5, idx)));
+      setActiveNav(Math.max(0, Math.min(slidesCount, idx)));
     },
     { passive: true },
   );
