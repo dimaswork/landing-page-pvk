@@ -8,8 +8,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: resolve(__dirname, "index.html"),
-        about: resolve(__dirname, "page2.html"),
-        contact: resolve(__dirname, "page3.html"),
+        zrv: resolve(__dirname, "zrv-page.html"),
       },
     },
   },
