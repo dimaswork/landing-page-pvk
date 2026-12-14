@@ -127,7 +127,7 @@ body {
   margin: 0 auto;
   padding: 0 24px 10px;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 8px;
   text-wrap: nowrap;
 }
@@ -805,7 +805,7 @@ body {
 }
 .branch-pills {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 8px;
 }
 .branch-pill {
@@ -961,7 +961,8 @@ body {
   }
   .telemetry-bar {
     padding: 0 10px 6px;
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     flex-wrap: wrap;
     gap: 5px;
   }
@@ -972,8 +973,6 @@ body {
     gap: 3px;
     letter-spacing: 0.01em;
     white-space: nowrap;
-    flex: 1;
-    min-width: 40%;
   }
   .tele-dot {
     display: none;

@@ -11,7 +11,7 @@ const APP_CONFIG = {
 };
 
 (function () {
-  let slidesCount = 5;
+  let slidesCount = 4;
 
   const sectionInviteEl = document.querySelector("#screen-invite");
   if (sectionInviteEl) {
@@ -50,8 +50,6 @@ const APP_CONFIG = {
         btn.classList.toggle("active", nav === "zrv");
       } else if (index === 3) {
         btn.classList.toggle("active", nav === "sbpp");
-      } else if (index === 4) {
-        btn.classList.toggle("active", nav === "reb");
       } else if (index === slidesCount) {
         btn.classList.toggle("active", nav === "invite");
       }
