@@ -277,7 +277,7 @@ body {
 }
 
 .screen-rtv .bg-layer {
-  background-image: url("/assets/scene_rtv_dark.jpg");
+  background-image: url("/assets/scene_rtv_d.jpg");
   background-position: right center;
 }
 .screen-rtv .scrim {
@@ -1029,7 +1029,7 @@ body {
     filter: brightness(1.18) contrast(1.04);
   }
   .screen-rtv .bg-layer {
-    background-image: url("/assets/scene_rtv_mobile.jpg");
+    background-image: url("/assets/scene_rtv_m.jpg");
   }
   .screen-zrv .bg-layer {
     background-image: url("/assets/scene_zrv_mobile.jpg");
