@@ -183,7 +183,7 @@ body {
   padding-bottom: 56px;
 }
 
-.fw-carousel,
+.fw-slide,
 .bg-layer:not(.fw-slide) {
   position: absolute;
   inset: -3.5%;
@@ -197,7 +197,7 @@ body {
   will-change: transform;
 }
 
-.fw-carousel,
+.fw-slide,
 .screen-hero .bg-layer,
 .screen-rtv .bg-layer,
 .screen-zrv .bg-layer,
@@ -207,7 +207,7 @@ body {
   animation: kenBurnsCinema 20s ease-in-out infinite alternate;
 }
 
-.fw-carousel {
+.fw-slide {
   animation-delay: -5s;
 }
 
@@ -254,7 +254,7 @@ body {
 
 /* DESKTOP BACKGROUNDS + ARTISTIC VIGNETTES */
 .screen-hero .bg-layer {
-  background-image: url("/assets/hero_dark.jpeg");
+  background-image: url("/assets/new_hero.jpeg");
   background-position: center center;
 }
 .screen-hero .scrim {
@@ -1024,7 +1024,7 @@ body {
     background-color: #121212;
   }
   .screen-hero .bg-layer {
-    background-image: url("/assets/hero_dark_mobile.jpeg");
+    background-image: url("/assets/new_hero.jpeg");
     background-position: center 26px;
     filter: brightness(1.18) contrast(1.04);
   }
